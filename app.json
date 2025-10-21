@@ -11,7 +11,22 @@
     "ios": {
       "supportsTablet": true
     },
+    "build": {
+      "preview": {
+        "distribution": "internal",
+        "android": {
+          "buildType": "apk"
+        }
+      },
+      "release-apk": {
+        "distribution": "internal", // Release-signed APK for sideloading
+        "android": {
+          "buildType": "apk"
+        }
+      }
+    },
     "android": {
+      "package": "com.sacube.diaryof",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -43,6 +58,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "eb865229-72d5-42f9-a0a6-6ca444673746"
+      }
     }
   }
 }
